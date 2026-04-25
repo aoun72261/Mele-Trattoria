@@ -1,0 +1,25 @@
+{
+  "name": "mele-trattoria-premium-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Premium React restaurant website for Mele Trattoria in St. Catharines.",
+  "type": "module",
+  "scripts": {
+    "build:frontend": "node scripts/build-frontend.cjs",
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "firebase": "latest",
+    "framer-motion": "latest",
+    "lucide-react": "latest",
+    "mongodb": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-router-dom": "latest",
+    "recharts": "latest",
+    "tailwindcss": "latest",
+    "vite": "latest"
+  }
+}
